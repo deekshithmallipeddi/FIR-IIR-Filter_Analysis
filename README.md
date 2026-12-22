@@ -1,4 +1,4 @@
-# FIR-IIR-Filter_Analysis
+
 # FIR/IIR Filter Analysis under Finite Word Length
 
 ## Problem
@@ -21,10 +21,9 @@ Remove 200 Hz noise from a 50 Hz signal, and study the effect of limited coeffic
 
 The 12-bit value is higher because rounding happened to favour these test frequencies.
 
-![Signals](signals.png)
-![Bits vs SNR](bits_vs_snr.png)
-![FIR response](fir_response.png)
-![IIR response](iir_response.png)
-
+![Signals](Signals.png)
+![Bits vs SNR](Bits_vs_Snr.png)
+![FIR response](FIR_Response.png)
+![IIR response](IIR_Response.png)
 ## What I learned
 I learned how FIR and IIR low-pass filters remove unwanted frequencies and how to measure the improvement using SNR. I also saw that storing filter coefficients with too few bits reduces performance, which matters when building filters on real hardware.
